@@ -43,7 +43,8 @@ httpd.serve_forever()
 ```
 # OUTPUT:
 
-![alt text](<../Screenshot 2026-11-03 141635.png>)
+<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/11ddf06f-438c-461c-9cf3-71516c09f9e7" />
+
 
 # RESULT:
 The program for implementing simple webserver is executed successfully.
