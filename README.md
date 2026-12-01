@@ -24,26 +24,29 @@ Testing the webserver.
 ```
 from http.server import HTTPServer, BaseHTTPRequestHandler
 
-content = '''<html>
+NAME = "SHAFI AHMED M S"
+
+content = f'''<html>
 <h1>Hello Everyone!!!</h1>
+<p>My name is {NAME}</p>
 </html>'''
 
-class Myserver(BaseHTTPRequestHandler): 
+class Myserver(BaseHTTPRequestHandler):
         def do_GET(self):
-                print ("Get request received...")
+                print("Get request received...")
                 self.send_response(200)
                 self.send_header("Content-Type", "text/html")
                 self.end_headers()
                 self.wfile.write(content.encode())
 
-print("This is my server")
-server_address = ('',8000)
-httpd = HTTPServer(server_address,Myserver)
+print("This is my server by", NAME)
+server_address = ('', 8000)
+httpd = HTTPServer(server_address, Myserver)
 httpd.serve_forever()
 ```
 # OUTPUT:
 
-<img width="1920" height="1079" alt="image" src="https://github.com/user-attachments/assets/11ddf06f-438c-461c-9cf3-71516c09f9e7" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/e9e2c1fb-179a-4ecd-a403-86b1e1462dd2" />
 
 
 # RESULT:
